@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anugerah Guru Tingkatan 6 SMK Jerantut 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+```
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #FF6B35 0%, #F7931E 25%, #FFD23F 50%, #4ECDC4 75%, #3D5AFE 100%);
+        background-size: 400% 400%;
+        animation: gradientShift 15s ease infinite;
+        min-height: 100vh;
+        padding: 20px;
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    /* Confetti Background */
+    .confetti {
+        position: fixed;
+        width: 10px;
+        height: 10px;
+        background: #ff6b35;
+        position: absolute;
+        animation: confetti-fall 3s linear infinite;
+        z-index: 0;
+    }
+
+    @keyframes confetti-fall {
+        to {
+            transform: translateY(100vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 30px;
+        box-shadow: 0 30px 90px rgba(0,0,0,0.3);
+        overflow: hidden;
+        position: relative;
+        z-index: 1;
+        animation: slideIn 0.6s ease-out;
+    }
+
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(-50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .header {
+        background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FFD23F 100%);
+        color: white;
+        padding: 50px 30px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .header::before {
+        content: '🎉';
+        position: absolute;
+        font-size: 100px;
+        opacity: 0.1;
+        top: -20px;
+        left: 20px;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .header::after {
+        content: '🏆';
+        position: absolute;
+        font-size: 100px;
+        opacity: 0.1;
+        bottom: -20px;
+        right: 20px;
+        animation: float 3s ease-in-out infinite 1.5s;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(10deg); }
+    }
+
+    .logo-container {
+        margin-bottom: 20px;
+        animation: bounce 2s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    .logo {
+        width: 120px;
+        height: 120px;
+        object-fit: contain;
+        filter: drop-shadow(0 8px 16px rgba(0,0,0,0.2));
+        background: white;
+        border-radius: 50%;
+        padding: 10px;
+        border: 5px solid white;
+    }
+
+    .header h1 {
+        font-size: 2.8em;
+        margin-bottom: 10px;
+        text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+        font-weight: 700;
+    }
+
+    .header .school-name {
+        font-size: 1.3em;
+        margin-bottom: 5px;
+        font-weight: 600;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .header .motto {
+        font-size: 0.9em;
+        opacity: 0.95;
+        font-style: italic;
+        letter-spacing: 2px;
+    }
+
+    .header p {
+        font-size: 1.2em;
+        opacity: 0.95;
+        margin-top: 10px;
+    }
+
+    .setup-section {
+        padding: 40px;
+        background: linear-gradient(to bottom, #FFF4E6 0%, #FFFFFF 100%);
+        border-bottom: 3px dashed #FF6B35;
+    }
+
+    .setup-section h2 {
+        color: #FF6B35;
+        margin-bottom: 20px;
+        font-size: 1.8em;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .teacher-input-container {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .teacher-input-container input {
+        flex: 1;
+        padding: 15px 20px;
+        border: 3px solid #FFD23F;
+        border-radius: 15px;
+        font-size: 1.1em;
+        font-family: 'Poppins', sans-serif;
+        transition: all 0.3s;
+    }
+
+    .teacher-input-container input:focus {
+        outline: none;
+        border-color: #FF6B35;
+        box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.2);
+        transform: translateY(-2px);
+    }
+
+    .teacher-input-container button {
+        padding: 15px 30px;
+        background: linear-gradient(135deg, #FF6B35, #F7931E);
+        color: white;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 1.1em;
+        transition: all 0.3s;
+        box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+    }
+
+    .teacher-input-container button:hover {
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 6px 20px rgba(255, 107, 53, 0.6);
+    }
+
+    .teacher-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+        min-height: 100px;
+    }
+
+    .teacher-tag {
+        background: linear-gradient(135deg, #4ECDC4, #44A5A3);
+        padding: 12px 20px;
+        border-radius: 25px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(78, 205, 196, 0.3);
+        animation: popIn 0.3s ease-out;
+        transition: all 0.3s;
+    }
+
+    .teacher-tag:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(78, 205, 196, 0.5);
+    }
+
+    @keyframes popIn {
+        from {
+            opacity: 0;
+            transform: scale(0.5);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    .teacher-tag button {
+        background: #FF6B35;
+        color: white;
+        border: none;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+    }
+
+    .teacher-tag button:hover {
+        background: #E85A2A;
+        transform: rotate(90deg);
+    }
+
+    .voting-section {
+        padding: 40px;
+        background: linear-gradient(to bottom, #FFFFFF 0%, #F0F9FF 100%);
+    }
+
+    .progress-bar {
+        background: linear-gradient(to right, #FFE5D9, #FFF4E6);
+        height: 30px;
+        border-radius: 20px;
+        margin: 20px 0;
+        overflow: hidden;
+        border: 3px solid #FF6B35;
+        box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .progress-fill {
+        background: linear-gradient(90deg, #FF6B35, #F7931E, #FFD23F);
+        height: 100%;
+        transition: width 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        padding-right: 15px;
+        color: white;
+        font-weight: 700;
+        font-size: 0.9em;
+        box-shadow: 0 2px 10px rgba(255, 107, 53, 0.5);
+    }
+
+    .progress-text {
+        text-align: center;
+        color: #FF6B35;
+        margin-top: 15px;
+        font-weight: 700;
+        font-size: 1.2em;
+    }
+
+    .category-group {
+        margin-bottom: 40px;
+    }
+
+    .category-group h3 {
+        background: linear-gradient(135deg, #3D5AFE, #536DFE);
+        color: white;
+        padding: 15px 25px;
+        border-radius: 15px;
+        margin-bottom: 25px;
+        font-size: 1.4em;
+        box-shadow: 0 5px 15px rgba(61, 90, 254, 0.3);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .category-item {
+        background: white;
+        padding: 25px;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        border: 3px solid #E3F2FD;
+        transition: all 0.3s;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    .category-item:hover {
+        border-color: #FFD23F;
+        box-shadow: 0 8px 25px rgba(255, 210, 63, 0.3);
+        transform: translateY(-3px);
+    }
+
+    .category-item.filled {
+        border-color: #4ECDC4;
+        background: linear-gradient(135deg, #E8F9F7 0%, #FFFFFF 100%);
+        box-shadow: 0 5px 20px rgba(78, 205, 196, 0.3);
+    }
+
+    .category-item.filled::before {
+        content: '✓';
+        position: absolute;
+        right: 30px;
+        top: 30px;
+        font-size: 2em;
+        color: #4ECDC4;
+        font-weight: bold;
+        animation: checkmark 0.5s ease-out;
+    }
+
+    @keyframes checkmark {
+        from {
+            opacity: 0;
+            transform: scale(0) rotate(-45deg);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+        }
+    }
+
+    .category-item {
+        position: relative;
+    }
+
+    .category-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+    }
+
+    .category-title {
+        font-weight: 700;
+        color: #2C3E50;
+        font-size: 1.15em;
+    }
+
+    .category-description {
+        color: #7F8C8D;
+        font-size: 0.95em;
+        margin-bottom: 15px;
+        font-style: italic;
+    }
+
+    .category-item select {
+        width: 100%;
+        padding: 15px 20px;
+        border: 3px solid #E3F2FD;
+        border-radius: 12px;
+        font-size: 1.05em;
+        background: white;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-family: 'Poppins', sans-serif;
+        font-weight: 500;
+    }
+
+    .category-item select:focus {
+        outline: none;
+        border-color: #FF6B35;
+        box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.2);
+    }
+
+    .category-item select:disabled {
+        background: #F5F5F5;
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+
+    .submit-container {
+        text-align: center;
+        padding: 40px;
+        background: linear-gradient(to bottom, #FFF4E6 0%, #FFE5D9 100%);
+    }
+
+    .submit-btn {
+        background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FFD23F 100%);
+        color: white;
+        padding: 20px 70px;
+        font-size: 1.4em;
+        font-weight: 700;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.4s;
+        box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    .submit-btn:hover:not(:disabled) {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 15px 40px rgba(255, 107, 53, 0.6);
+    }
+
+    .submit-btn:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .alert {
+        padding: 20px;
+        margin: 25px 40px;
+        border-radius: 15px;
+        font-weight: 600;
+        animation: slideDown 0.5s ease-out;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .alert-warning {
+        background: #FFF4E6;
+        color: #F7931E;
+        border: 3px solid #FFD23F;
+    }
+
+    .alert-success {
+        background: #E8F9F7;
+        color: #00A896;
+        border: 3px solid #4ECDC4;
+    }
+
+    .results-section {
+        padding: 40px;
+        background: linear-gradient(to bottom, #FFFFFF 0%, #FFF4E6 100%);
+    }
+
+    .result-item {
+        background: white;
+        padding: 20px 30px;
+        margin-bottom: 15px;
+        border-radius: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-left: 6px solid #FF6B35;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        transition: all 0.3s;
+        animation: resultSlideIn 0.5s ease-out;
+    }
+
+    .result-item:nth-child(even) {
+        border-left-color: #4ECDC4;
+    }
+
+    .result-item:hover {
+        transform: translateX(10px);
+        box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    @keyframes resultSlideIn {
+        from {
+            opacity: 0;
+            transform: translateX(-50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .result-category {
+        font-weight: 600;
+        color: #2C3E50;
+        font-size: 1.05em;
+    }
+
+    .result-teacher {
+        color: #FF6B35;
+        font-weight: 700;
+        font-size: 1.2em;
+    }
+
+    /* Sparkles animation */
+    .sparkle {
+        position: fixed;
+        pointer-events: none;
+        animation: sparkle 1s ease-out forwards;
+    }
+
+    @keyframes sparkle {
+        0% {
+            transform: scale(0) rotate(0deg);
+            opacity: 1;
+        }
+        100% {
+            transform: scale(1.5) rotate(180deg);
+            opacity: 0;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .header h1 {
+            font-size: 2em;
+        }
+        
+        .logo {
+            width: 90px;
+            height: 90px;
+        }
+        
+        .container {
+            border-radius: 0;
+        }
+        
+        body {
+            padding: 0;
+        }
+
+        .category-item {
+            padding: 20px;
+        }
+
+        .submit-btn {
+            padding: 15px 40px;
+            font-size: 1.1em;
+        }
+    }
+
+    /* Celebration animation */
+    @keyframes celebrate {
+        0%, 100% { transform: rotate(-5deg); }
+        50% { transform: rotate(5deg); }
+    }
+
+    .celebrating {
+        animation: celebrate 0.5s ease-in-out 3;
+    }
+</style>
+```
+
+</head>
+<body>
+    <!-- Generate some confetti -->
+    <script>
+        for(let i = 0; i < 50; i++) {
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + '%';
+            confetti.style.animationDelay = Math.random() * 3 + 's';
+            confetti.style.background = ['#FF6B35', '#F7931E', '#FFD23F', '#4ECDC4', '#3D5AFE'][Math.floor(Math.random() * 5)];
+            confetti.style.width = confetti.style.height = Math.random() * 10 + 5 + 'px';
+            document.body.appendChild(confetti);
+        }
+    </script>
+
+```
+<div class="container">
+    <div class="header">
+        <div class="logo-container">
+            <img src="data:image/jpeg;base64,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" alt="Logo SMK Seri Kelantan" class="logo">
+        </div>
+        <div class="school-name">SMK JERANTUT</div>
+        <div class="motto"> </div>
+        <h1>🏆 Anugerah Guru Tingkatan 6 2026 🏆</h1>
+        <p>✨ Sistem Pengundian Interaktif ✨</p>
+    </div>
+
+    <div id="setupSection" class="setup-section">
+        <h2>📝 Senarai Nama Guru</h2>
+        <p style="color: #666; margin-bottom: 20px; font-size: 1.05em;">
+            Masukkan nama-nama guru yang layak untuk anugerah (minimum 20 orang):
+        </p>
+        
+        <div class="teacher-input-container">
+            <input type="text" id="teacherInput" placeholder="Contoh: Puan Aminah" onkeypress="if(event.key==='Enter') addTeacher()">
+            <button onclick="addTeacher()">➕ Tambah</button>
+        </div>
+
+        <div class="teacher-list" id="teacherList"></div>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <button class="submit-btn" onclick="startVoting()" id="startVotingBtn" disabled>
+                🚀 Mula Mengundi
+            </button>
+        </div>
+    </div>
+
+    <div id="votingSection" class="voting-section" style="display: none;">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+        <div class="progress-text" id="progressText">0 / 20 kategori lengkap 🎯</div>
+
+        <div id="alertContainer"></div>
+
+        <!-- Kategori Profesionalisme -->
+        <div class="category-group">
+            <h3>👨‍🏫 Kategori Profesionalisme</h3>
+            
+            <div class="category-item" data-category="dedikasi">
+                <div class="category-header">
+                    <span class="category-title">1. 🌟 Guru Paling Dedikasi</span>
+                </div>
+                <div class="category-description">Sentiasa komited dan berdedikasi</div>
+                <select id="category-dedikasi" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="kreatif">
+                <div class="category-header">
+                    <span class="category-title">2. 🎨 Guru Paling Kreatif</span>
+                </div>
+                <div class="category-description">Kaedah pengajaran yang inovatif</div>
+                <select id="category-kreatif" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="sabar">
+                <div class="category-header">
+                    <span class="category-title">3. 🧘 Guru Paling Sabar</span>
+                </div>
+                <div class="category-description">Tenang dan penyabar dengan pelajar</div>
+                <select id="category-sabar" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="teknologi">
+                <div class="category-header">
+                    <span class="category-title">4. 💻 Guru Teknologi Terkini</span>
+                </div>
+                <div class="category-description">Mahir guna IT dalam pengajaran</div>
+                <select id="category-teknologi" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="inspirasi">
+                <div class="category-header">
+                    <span class="category-title">5. 💡 Guru Paling Inspirasi</span>
+                </div>
+                <div class="category-description">Memberi motivasi kepada pelajar</div>
+                <select id="category-inspirasi" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Kategori Personaliti -->
+        <div class="category-group">
+            <h3>✨ Kategori Personaliti</h3>
+            
+            <div class="category-item" data-category="mesra">
+                <div class="category-header">
+                    <span class="category-title">6. 😊 Guru Paling Mesra</span>
+                </div>
+                <div class="category-description">Mudah didekati dan peramah</div>
+                <select id="category-mesra" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="sporting">
+                <div class="category-header">
+                    <span class="category-title">7. ⚽ Guru Paling Sporting</span>
+                </div>
+                <div class="category-description">Sporting dan best dengan pelajar</div>
+                <select id="category-sporting" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="kelakar">
+                <div class="category-header">
+                    <span class="category-title">8. 😂 Guru Paling Kelakar</span>
+                </div>
+                <div class="category-description">Selalu buat kelas jadi ceria</div>
+                <select id="category-kelakar" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="cool">
+                <div class="category-header">
+                    <span class="category-title">9. 😎 Guru Paling Cool</span>
+                </div>
+                <div class="category-description">Style dan relatable dengan pelajar</div>
+                <select id="category-cool" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="positif">
+                <div class="category-header">
+                    <span class="category-title">10. ☀️ Guru Paling Positif</span>
+                </div>
+                <div class="category-description">Sentiasa optimis dan ceria</div>
+                <select id="category-positif" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Kategori Khas -->
+        <div class="category-group">
+            <h3>⭐ Kategori Khas</h3>
+            
+            <div class="category-item" data-category="fashionista">
+                <div class="category-header">
+                    <span class="category-title">11. 👗 Guru Fashionista</span>
+                </div>
+                <div class="category-description">Dressing paling bergaya</div>
+                <select id="category-fashionista" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="punctual">
+                <div class="category-header">
+                    <span class="category-title">12. ⏰ Guru Paling Punctual</span>
+                </div>
+                <div class="category-description">Tak pernah lambat</div>
+                <select id="category-punctual" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="energetik">
+                <div class="category-header">
+                    <span class="category-title">13. ⚡ Guru Paling Energetik</span>
+                </div>
+                <div class="category-description">Sentiasa bersemangat</div>
+                <select id="category-energetik" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="multitasker">
+                <div class="category-header">
+                    <span class="category-title">14. 🎯 Guru Multi-Tasker Terbaik</span>
+                </div>
+                <div class="category-description">Boleh handle banyak benda serentak</div>
+                <select id="category-multitasker" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="motivator">
+                <div class="category-header">
+                    <span class="category-title">15. 🔥 Guru Motivator Terbaik</span>
+                </div>
+                <div class="category-description">Pandai bagi semangat</div>
+                <select id="category-motivator" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Kategori Fun -->
+        <div class="category-group">
+            <h3>🎉 Kategori Fun</h3>
+            
+            <div class="category-item" data-category="strict">
+                <div class="category-header">
+                    <span class="category-title">16. 💪 Guru Paling Strict (Tapi Sayang)</span>
+                </div>
+                <div class="category-description">Tegas tetapi penyayang</div>
+                <select id="category-strict" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="happening">
+                <div class="category-header">
+                    <span class="category-title">17. 🔊 Guru Paling Happening</span>
+                </div>
+                <div class="category-description">Update dengan trend terkini</div>
+                <select id="category-happening" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="kaunselor">
+                <div class="category-header">
+                    <span class="category-title">18. 🤗 Guru Kaunselor Terbaik</span>
+                </div>
+                <div class="category-description">Pandai dengar masalah pelajar</div>
+                <select id="category-kaunselor" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="selfie">
+                <div class="category-header">
+                    <span class="category-title">19. 📸 Guru Paling Sporting Selfie</span>
+                </div>
+                <div class="category-description">Suka ambil gambar dengan pelajar</div>
+                <select id="category-selfie" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+
+            <div class="category-item" data-category="legend">
+                <div class="category-header">
+                    <span class="category-title">20. 👑 Guru Legend Sekolah</span>
+                </div>
+                <div class="category-description">Paling lama dan banyak pengalaman</div>
+                <select id="category-legend" onchange="handleSelection(this)">
+                    <option value="">-- Pilih Guru --</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="submit-container">
+            <button class="submit-btn" onclick="submitVotes()" id="submitBtn" disabled>
+                🎊 Hantar Undian 🎊
+            </button>
+        </div>
+    </div>
+
+    <div id="resultsSection" class="results-section" style="display: none;">
+        <h2 style="text-align: center; color: #FF6B35; margin-bottom: 30px; font-size: 2em;">
+            🎉 Keputusan Undian Anda 🎉
+        </h2>
+        <div id="resultsList"></div>
+        <div style="text-align: center; margin-top: 40px;">
+            <button class="submit-btn" onclick="resetVoting()">
+                🔄 Undi Semula
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    let teachers = [];
+    let selectedTeachers = {};
+    let votes = {};
+
+    const categories = [
+        'dedikasi', 'kreatif', 'sabar', 'teknologi', 'inspirasi',
+        'mesra', 'sporting', 'kelakar', 'cool', 'positif',
+        'fashionista', 'punctual', 'energetik', 'multitasker', 'motivator',
+        'strict', 'happening', 'kaunselor', 'selfie', 'legend'
+    ];
+
+    const categoryNames = {
+        'dedikasi': '🌟 Guru Paling Dedikasi',
+        'kreatif': '🎨 Guru Paling Kreatif',
+        'sabar': '🧘 Guru Paling Sabar',
+        'teknologi': '💻 Guru Teknologi Terkini',
+        'inspirasi': '💡 Guru Paling Inspirasi',
+        'mesra': '😊 Guru Paling Mesra',
+        'sporting': '⚽ Guru Paling Sporting',
+        'kelakar': '😂 Guru Paling Kelakar',
+        'cool': '😎 Guru Paling Cool',
+        'positif': '☀️ Guru Paling Positif',
+        'fashionista': '👗 Guru Fashionista',
+        'punctual': '⏰ Guru Paling Punctual',
+        'energetik': '⚡ Guru Paling Energetik',
+        'multitasker': '🎯 Guru Multi-Tasker Terbaik',
+        'motivator': '🔥 Guru Motivator Terbaik',
+        'strict': '💪 Guru Paling Strict (Tapi Sayang)',
+        'happening': '🔊 Guru Paling Happening',
+        'kaunselor': '🤗 Guru Kaunselor Terbaik',
+        'selfie': '📸 Guru Paling Sporting Selfie',
+        'legend': '👑 Guru Legend Sekolah'
+    };
+
+    function addTeacher() {
+        const input = document.getElementById('teacherInput');
+        const name = input.value.trim();
+        
+        if (name && !teachers.includes(name)) {
+            teachers.push(name);
+            updateTeacherList();
+            input.value = '';
+            input.focus();
+            
+            // Add sparkle effect
+            createSparkle(input);
+        }
+    }
+
+    function removeTeacher(name) {
+        teachers = teachers.filter(t => t !== name);
+        updateTeacherList();
+    }
+
+    function updateTeacherList() {
+        const container = document.getElementById('teacherList');
+        container.innerHTML = teachers.map(teacher => `
+            <div class="teacher-tag">
+                ${teacher}
+                <button onclick="removeTeacher('${teacher.replace(/'/g, "\\'")}')">×</button>
+            </div>
+        `).join('');
+
+        const startBtn = document.getElementById('startVotingBtn');
+        startBtn.disabled = teachers.length < 20;
+        
+        if (teachers.length < 20) {
+            startBtn.textContent = `🚀 Tambah ${20 - teachers.length} guru lagi`;
+        } else {
+            startBtn.textContent = '🚀 Mula Mengundi';
+        }
+    }
+
+    function startVoting() {
+        if (teachers.length < 20) {
+            alert('Sila masukkan sekurang-kurangnya 20 nama guru! 📝');
+            return;
+        }
+
+        document.getElementById('setupSection').style.display = 'none';
+        document.getElementById('votingSection').style.display = 'block';
+
+        // Populate all dropdowns
+        categories.forEach(category => {
+            const select = document.getElementById(`category-${category}`);
+            select.innerHTML = '<option value="">-- Pilih Guru --</option>' +
+                teachers.map(teacher => `<option value="${teacher}">${teacher}</option>`).join('');
+        });
+
+        // Smooth scroll to top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function handleSelection(selectElement) {
+        const category = selectElement.id.replace('category-', '');
+        const selectedTeacher = selectElement.value;
+        
+        // Remove previous selection for this category
+        if (votes[category]) {
+            delete selectedTeachers[votes[category]];
+        }
+        
+        // Check if teacher is already selected in another category
+        if (selectedTeacher && selectedTeachers[selectedTeacher]) {
+            showAlert('warning', `⚠️ ${selectedTeacher} sudah dipilih untuk kategori ${categoryNames[selectedTeachers[selectedTeacher]]}!`);
+            selectElement.value = '';
+            return;
+        }
+        
+        // Update selections
+        if (selectedTeacher) {
+            votes[category] = selectedTeacher;
+            selectedTeachers[selectedTeacher] = category;
+            selectElement.parentElement.classList.add('filled');
+            
+            // Add celebration effect
+            createSparkle(selectElement);
+        } else {
+            delete votes[category];
+            selectElement.parentElement.classList.remove('filled');
+        }
+        
+        updateProgress();
+        updateDropdowns();
+    }
+
+    function updateDropdowns() {
+        categories.forEach(category => {
+            const select = document.getElementById(`category-${category}`);
+            const currentValue = select.value;
+            
+            Array.from(select.options).forEach(option => {
+                if (option.value === '') return;
+                
+                if (option.value === currentValue) {
+                    option.disabled = false;
+                } else {
+                    option.disabled = selectedTeachers[option.value] !== undefined;
+                }
+            });
+        });
+    }
+
+    function updateProgress() {
+        const completed = Object.keys(votes).length;
+        const percentage = (completed / 20) * 100;
+        
+        const progressFill = document.getElementById('progressFill');
+        progressFill.style.width = percentage + '%';
+        progressFill.textContent = percentage === 100 ? '🎉 Lengkap!' : '';
+        
+        document.getElementById('progressText').textContent = `${completed} / 20 kategori lengkap 🎯`;
+        
+        const submitBtn = document.getElementById('submitBtn');
+        submitBtn.disabled = completed !== 20;
+        
+        if (completed === 20) {
+            submitBtn.classList.add('celebrating');
+            setTimeout(() => submitBtn.classList.remove('celebrating'), 1500);
+        }
+    }
+
+    function showAlert(type, message) {
+        const container = document.getElementById('alertContainer');
+        container.innerHTML = `<div class="alert alert-${type}">${message}</div>`;
+        setTimeout(() => {
+            container.innerHTML = '';
+        }, 4000);
+    }
+
+    function createSparkle(element) {
+        const rect = element.getBoundingClientRect();
+        const sparkle = document.createElement('div');
+        sparkle.className = 'sparkle';
+        sparkle.textContent = '✨';
+        sparkle.style.left = rect.left + rect.width / 2 + 'px';
+        sparkle.style.top = rect.top + rect.height / 2 + 'px';
+        sparkle.style.position = 'fixed';
+        sparkle.style.fontSize = '30px';
+        sparkle.style.zIndex = '9999';
+        document.body.appendChild(sparkle);
+        setTimeout(() => sparkle.remove(), 1000);
+    }
+
+    function submitVotes() {
+        if (Object.keys(votes).length !== 20) {
+            showAlert('warning', '⚠️ Sila lengkapkan semua 20 kategori!');
+            return;
+        }
+
+        // Show results
+        document.getElementById('votingSection').style.display = 'none';
+        document.getElementById('resultsSection').style.display = 'block';
+
+        const resultsList = document.getElementById('resultsList');
+        resultsList.innerHTML = categories.map((category, index) => `
+            <div class="result-item" style="animation-delay: ${index * 0.05}s">
+                <div class="result-category">${index + 1}. ${categoryNames[category]}</div>
+                <div class="result-teacher">${votes[category]}</div>
+            </div>
+        `).join('');
+
+        // Copy to clipboard
+        const resultsText = `🏆 ANUGERAH GURU Tingkatan 6 SMK Jerantut 2026 🏆\n\n` +
+            categories.map((category, index) => 
+                `${index + 1}. ${categoryNames[category]}: ${votes[category]}`
+            ).join('\n');
+        
+        navigator.clipboard.writeText(resultsText).then(() => {
+            showAlert('success', '✅ Keputusan telah disalin ke clipboard!');
+        });
+
+        // Smooth scroll to top
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        // Create celebration confetti
+        for(let i = 0; i < 100; i++) {
+            setTimeout(() => {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.top = '-10px';
+                confetti.style.background = ['#FF6B35', '#F7931E', '#FFD23F', '#4ECDC4', '#3D5AFE'][Math.floor(Math.random() * 5)];
+                confetti.style.width = confetti.style.height = Math.random() * 15 + 5 + 'px';
+                document.body.appendChild(confetti);
+                setTimeout(() => confetti.remove(), 3000);
+            }, i * 20);
+        }
+    }
+
+    function resetVoting() {
+        votes = {};
+        selectedTeachers = {};
+        
+        categories.forEach(category => {
+            const select = document.getElementById(`category-${category}`); ‎<This message was edited>
